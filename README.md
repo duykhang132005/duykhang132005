@@ -16,9 +16,6 @@
 [![LinkedIn](./badges/linkedin.svg)](https://www.linkedin.com/in/khangnd01/)
 [![Email](./badges/email.svg)](mailto:khangnd01@gmail.com)
 
-![Followers](https://img.shields.io/github/followers/duykhang132005?style=for-the-badge&color=E07A1F&labelColor=0D1117)
-![Stars](https://img.shields.io/github/stars/duykhang132005?style=for-the-badge&color=C26212&labelColor=0D1117)
-
 </div>
 
 ---
@@ -160,16 +157,6 @@ Research assistantship under Prof. Esther James in Harvard's Department of Earth
   - **Selected Coursework:** `Data Structures & Algorithms` `Systems Programming & Machine Organization` `Data Science & Machine Learning` `Technology & Policy of Climate Change` `Scientific Instrumentation for Climate Change` `Planetary Crusts & Interstellar Materials`
 - **CS50: Introduction to Computer Science** (Harvard University)
   - **Head Teaching Fellow** (May 2025 to Present): mentoring teaching fellows, leading weekly sections and office hours supporting 600+ students, and representing CS50 at Puzzle Days, Project Fairs, and Hackathons.
-
----
-
-## GitHub Activity
-
-<div align="center">
-
-[![GitHub Streak](https://streak-stats.demolab.com?user=duykhang132005&hide_border=true&background=0D1117&ring=E07A1F&fire=E07A1F&currStreakNum=FFFFFF&sideNums=E07A1F&currStreakLabel=E07A1F&sideLabels=E5E7EB&dates=9CA3AF&stroke=30363D)](https://git.io/streak-stats)
-
-</div>
 
 ---
 
