@@ -1,7 +1,7 @@
 <div align="center">
 
 <!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C26212,100:E07A1F&height=180&section=header&text=Khang%20Nguyen&fontSize=52&fontColor=FFFFFF&fontAlignY=38&desc=Computer%20Science%20%26%20Earth%20and%20Planetary%20Sciences%20%40%20Harvard&descAlignY=62&descSize=16&animation=fadeIn" width="100%" alt="Khang Nguyen banner" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:C26212,100:E07A1F&height=200&section=header&text=Khang%20Nguyen&fontSize=54&fontColor=FFFFFF&fontAlignY=33&desc=Computer%20Science%20%2B%20Earth%20and%20Planetary%20Sciences%20at%20Harvard&descAlignY=53&descSize=17&animation=fadeIn" width="100%" alt="Khang Nguyen banner" />
 
 <!-- Animated Tagline -->
 <a href="https://duykhang132005.github.io/portfolio/">
@@ -11,9 +11,9 @@
 <br />
 
 <!-- Identity & Contact Badges -->
-![Harvard](https://img.shields.io/badge/Harvard_University-'27-A51C30?style=for-the-badge&logo=harvard&logoColor=white)
+![Harvard](https://img.shields.io/badge/Harvard_University-Class_of_2027-A51C30?style=for-the-badge&logo=academia&logoColor=white)
 [![Portfolio](https://img.shields.io/badge/Portfolio-Visit_Site-E07A1F?style=for-the-badge&logo=githubpages&logoColor=white)](https://duykhang132005.github.io/portfolio/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-khangnd01-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/khangnd01/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-khangnd01-0A66C2?style=for-the-badge)](https://www.linkedin.com/in/khangnd01/)
 [![Email](https://img.shields.io/badge/Email-khangnd01%40gmail.com-C26212?style=for-the-badge&logo=gmail&logoColor=white)](mailto:khangnd01@gmail.com)
 
 ![Followers](https://img.shields.io/github/followers/duykhang132005?style=for-the-badge&color=E07A1F&labelColor=0D1117)
@@ -131,13 +131,22 @@ Research assistantship under Prof. Esther James in Harvard's Department of Earth
 
 <img src="https://skillicons.dev/icons?i=py,c,cpp,java,ts,js,html,css,matlab" alt="Languages: Python, C, C++, Java, TypeScript, JavaScript, HTML, CSS, MATLAB" />
 
+<br /><br />
+
 **Frameworks, Cloud & Tools**
 
 <img src="https://skillicons.dev/icons?i=react,flask,sqlite,aws,docker,git,vscode,linux" alt="Frameworks and tools: React, Flask, SQLite, AWS, Docker, Git, VS Code, Linux" />
 
+<br /><br />
+
 **Scientific, GIS & Hardware**
 
-`GMT` · `ArcGIS` · `Jupyter Notebooks` · `SolidWorks` · `Tinkercad` · `SQL`
+![GMT](https://img.shields.io/badge/GMT-Mapping_Tools-242938?style=for-the-badge&labelColor=C26212)
+![ArcGIS](https://img.shields.io/badge/ArcGIS-Geospatial-242938?style=for-the-badge&labelColor=E07A1F)
+![Jupyter](https://img.shields.io/badge/Jupyter-Notebooks-242938?style=for-the-badge&logo=jupyter&logoColor=white&labelColor=C26212)
+![SolidWorks](https://img.shields.io/badge/SolidWorks-CAD-242938?style=for-the-badge&labelColor=E07A1F)
+![Tinkercad](https://img.shields.io/badge/Tinkercad-3D_Modeling-242938?style=for-the-badge&labelColor=C26212)
+![SQL](https://img.shields.io/badge/SQL-Databases-242938?style=for-the-badge&labelColor=E07A1F)
 
 </div>
 
@@ -158,7 +167,7 @@ Research assistantship under Prof. Esther James in Harvard's Department of Earth
 
 <div align="center">
 
-[![GitHub Streak](https://streak-stats.demolab.com?user=duykhang132005&theme=github-dark-blue&hide_border=true&background=0D1117&ring=E07A1F&fire=E07A1F&currStreakLabel=E07A1F&sideLabels=E5E7EB&dates=9CA3AF)](https://git.io/streak-stats)
+[![GitHub Streak](https://streak-stats.demolab.com?user=duykhang132005&hide_border=true&background=0D1117&ring=E07A1F&fire=E07A1F&currStreakNum=FFFFFF&sideNums=E07A1F&currStreakLabel=E07A1F&sideLabels=E5E7EB&dates=9CA3AF&stroke=30363D)](https://git.io/streak-stats)
 
 </div>
 
