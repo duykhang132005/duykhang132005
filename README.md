@@ -160,23 +160,6 @@ Research assistantship under Prof. Esther James in Harvard's Department of Earth
 
 ---
 
-## Current Focus
-
-```yaml
-status: Senior at Harvard (CS + Earth & Planetary Sciences '27)
-teaching:
-  course: CS50 (Head Teaching Fellow)
-  stack: [C, Python, SQL, Flask, React]
-building:
-  - Signa (browser hand-sign chord instrument)
-  - Musi (music ranking web app)
-  - Parting Notes (choir tower-defense game)
-  - Grove (personal todo app)
-outside_code:
-  ensembles: [Harvard Glee Club, Harvard Din & Tonics, Harvard University Band Color Guard]
-  languages: [English, Vietnamese, Spanish]
-```
-
 <div align="center">
 
 <!-- Footer Banner -->
