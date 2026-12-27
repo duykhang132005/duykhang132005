@@ -22,7 +22,7 @@
 
 ## About Me
 
-I am a senior at **Harvard University** (Class of 2027) concentrating in **Computer Science** and **Earth & Planetary Sciences**, building full-stack and systems software at the intersection of climate data, engineering, and music. I currently serve as a **Head Teaching Fellow for CS50**, mentoring teaching fellows and supporting 600+ students across C, Python, SQL, and web development. Previously, I engineered CBAM climate compliance workflows and backend security fixes at **Nuoa.io** and modernized decade-old geospatial data pipelines in Harvard EPS under Prof. Esther James. Outside of software, I conduct with the **Harvard Glee Club**, served as President of **The Harvard Din & Tonics**, and founded the **Harvard University Band Color Guard**.
+I am a senior at **Harvard University** (Class of 2027) concentrating in **Computer Science** and **Earth & Planetary Sciences**, building full-stack and systems software at the intersection of climate data, engineering, and music. I currently serve as a **Head Teaching Fellow for CS50**, mentoring teaching fellows and supporting 600+ students across C, Python, SQL, and web development. Previously, I engineered CBAM climate compliance workflows and backend security fixes at **Nuoa.io** and modernized decade-old geospatial data pipelines in Harvard EPS under Prof. Esther James. Outside of software, I conduct with the **Harvard Glee Club** and spin with the **Harvard University Band Color Guard** and **Harvard University Band**.
 
 **Open To:** Software Engineering (Full-Stack & Systems) · Climate & Geospatial Engineering · Research Collaborations
 
